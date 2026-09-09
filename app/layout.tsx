@@ -1,33 +1,9 @@
+import type { Metadata } from 'next';
 import './globals.css';
-import { Inter } from 'next/font/google';
 
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-});
-
-export const metadata = {
-  title: 'Entrümpelung München | Entsorgung & Hausauflösung – Entrümpelmeister',
-  description: 'Professionelle Entrümpelung, Entsorgung & Hausauflösung in München. Schnell, zuverlässig, zum Festpreis. Jetzt kostenlose Besichtigung per WhatsApp sichern!',
-  keywords: [
-    'Entrümpelung München',
-    'Entsorgung München',
-    'Hausauflösung München',
-    'Wohnungsauflösung München',
-    'Entrümpelungsfirma München',
-    'Haushaltsauflösung München',
-  ],
-  openGraph: {
-    title: 'Entrümpelung München | Entsorgung & Hausauflösung – Entrümpelmeister',
-    description: 'Professionelle Entrümpelung, Entsorgung & Hausauflösung in München. Schnell, zuverlässig, zum Festpreis. Jetzt kostenlose Besichtigung per WhatsApp sichern!',
-    locale: 'de_DE',
-    type: 'website',
-    siteName: 'Entrümpelmeister',
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+export const metadata: Metadata = {
+  title: 'Bayern-Rümpelprofis | Entrümpelung & Haushaltsauflösung München',
+  description: 'Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in München und Umgebung. Schnell, zuverlässig und fair. Jetzt Angebot einholen!',
 };
 
 export default function RootLayout({
@@ -35,13 +11,40 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'LocalBusiness',
+    'name': 'Firma Karaoluk - Bayern-Rümpelprofis',
+    'image': 'https://bayern-ruempelprofis.de/favicon.ico',
+    '@id': 'https://bayern-ruempelprofis.de',
+    'url': 'https://bayern-ruempelprofis.de',
+    'telephone': '+491639603781',
+    'email': 'info@bayern-ruempelprofis.de',
+    'address': {
+      '@type': 'PostalAddress',
+      'streetAddress': 'Am Hedernfeld 26',
+      'addressLocality': 'München',
+      'postalCode': '81375',
+      'addressCountry': 'DE'
+    },
+    'geo': {
+      '@type': 'GeoCoordinates',
+      'latitude': 48.1180,
+      'longitude': 11.4870
+    },
+    'areaServed': ['München', 'Bayern'],
+    'priceRange': '€€'
+  };
+
   return (
-    <html lang="de" className="scroll-smooth">
-      <body className={`${inter.variable} font-sans bg-zinc-950 text-zinc-50 antialiased min-h-screen flex flex-col`}>
-        <main className="flex-grow">
-          {children}
-        </main>
-      </body>
+    <html lang="de">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }

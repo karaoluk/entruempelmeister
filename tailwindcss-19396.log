@@ -1,0 +1,82 @@
+2026-07-22T18:00:16.036359Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2026-07-22T18:00:16.036913Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister", pattern: "**/*", negated: false }
+2026-07-22T18:00:16.037952Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2026-07-22T18:00:16.037976Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister" }
+2026-07-22T18:00:16.039517Z  INFO discover_sources: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.039698Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.049911Z  INFO discover_sources:walk_synchronous: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.050565Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\k0e4Fde-jtWCUnAjikYDH\\_ssgManifest.js"
+2026-07-22T18:00:16.050592Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\globe.svg"
+2026-07-22T18:00:16.050612Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.claude\\settings.local.json"
+2026-07-22T18:00:16.050627Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\plugins\\package.json"
+2026-07-22T18:00:16.050617Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\08b4gunwa4fxu.js"
+2026-07-22T18:00:16.050651Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\state.json"
+2026-07-22T18:00:16.050703Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\CLAUDE.md"
+2026-07-22T18:00:16.050720Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\AGENTS.md"
+2026-07-22T18:00:16.050751Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\file.svg"
+2026-07-22T18:00:16.050777Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\next.svg"
+2026-07-22T18:00:16.050773Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\faq\\page.tsx"
+2026-07-22T18:00:16.050784Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\functions\\manifest.json"
+2026-07-22T18:00:16.050832Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\public\\globe.svg"
+2026-07-22T18:00:16.050788Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\netlify.toml"
+2026-07-22T18:00:16.050862Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\agb\\page.tsx"
+2026-07-22T18:00:16.050865Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\package.json"
+2026-07-22T18:00:16.050883Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\eslint.config.mjs"
+2026-07-22T18:00:16.050896Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\gartenarbeit\\page.tsx"
+2026-07-22T18:00:16.050923Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1_79_nwsipjym.js"
+2026-07-22T18:00:16.050949Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\vercel.svg"
+2026-07-22T18:00:16.050965Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\public\\window.svg"
+2026-07-22T18:00:16.050979Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\components\\.txt"
+2026-07-22T18:00:16.050936Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\0cz1d0mv5g_q7.js"
+2026-07-22T18:00:16.050981Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\postcss.config.mjs"
+2026-07-22T18:00:16.050981Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\hizmet-bolgelerimiz\\page.tsx"
+2026-07-22T18:00:16.050989Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\public\\next.svg"
+2026-07-22T18:00:16.051195Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\k0e4Fde-jtWCUnAjikYDH\\_buildManifest.js"
+2026-07-22T18:00:16.051219Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\components\\ContactForm.tsx"
+2026-07-22T18:00:16.051228Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\components\\Header.tsx"
+2026-07-22T18:00:16.050989Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\hizmet-bolgelerimiz\\Accordion.tsx"
+2026-07-22T18:00:16.051022Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\next.config.ts"
+2026-07-22T18:00:16.051107Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\public\\file.svg"
+2026-07-22T18:00:16.051210Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\README.md"
+2026-07-22T18:00:16.051014Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\window.svg"
+2026-07-22T18:00:16.051369Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\tsconfig.json"
+2026-07-22T18:00:16.051386Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\k0e4Fde-jtWCUnAjikYDH\\_clientMiddlewareManifest.js"
+2026-07-22T18:00:16.051403Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1lqth6hmtl8gz.js"
+2026-07-22T18:00:16.051236Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\layout.tsx"
+2026-07-22T18:00:16.051034Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\2xacreotc6gkt.js"
+2026-07-22T18:00:16.051447Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\vercel.json"
+2026-07-22T18:00:16.051373Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\page.tsx"
+2026-07-22T18:00:16.051390Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1qrum97v-3897.js"
+2026-07-22T18:00:16.051235Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\impressum\\page.tsx"
+2026-07-22T18:00:16.051231Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1ao58ufzg5pzm.js"
+2026-07-22T18:00:16.051110Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\2a5p76kkaubqe.js"
+2026-07-22T18:00:16.051310Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\public\\vercel.svg"
+2026-07-22T18:00:16.051544Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\2r3yn6-nhry4x.js"
+2026-07-22T18:00:16.051622Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\000bj4o5g6wl9.js"
+2026-07-22T18:00:16.051604Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\036wqrxodfw-l.js"
+2026-07-22T18:00:16.051557Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1v9l1f3vej_lf.js"
+2026-07-22T18:00:16.051655Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\turbopack-3o0h8f74fe1se.js"
+2026-07-22T18:00:16.051722Z  INFO discover_sources: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.051743Z  INFO extract_candidates: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.051749Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.051755Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.056066Z  INFO extract_candidates:parse_all_blobs:extract: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.056219Z  INFO extract_candidates:parse_all_blobs: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.056237Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.056241Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: Reading 2 file(s)
+2026-07-22T18:00:16.056544Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\.netlify\\static\\_next\\static\\chunks\\1mi3fdgy2t05s.css"
+2026-07-22T18:00:16.056660Z  INFO tailwindcss_oxide::scanner: Reading "C:\\Users\\Osman Said Karaoluk\\Desktop\\entruempelmeister\\app\\globals.css"
+2026-07-22T18:00:16.056691Z  INFO extract_candidates:read_all_files: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.056706Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.056714Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.056836Z  INFO extract_candidates:extract_css_variables:extract: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.056850Z  INFO extract_candidates:extract_css_variables: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.057553Z  INFO extract_candidates: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.058659Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.058680Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.058687Z  INFO get_files:discover_sources: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.058806Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.059245Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.059256Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: enter
+2026-07-22T18:00:16.059261Z  INFO get_globs:discover_sources: tailwindcss_oxide::scanner: exit
+2026-07-22T18:00:16.069656Z  INFO get_globs: tailwindcss_oxide::scanner: exit
