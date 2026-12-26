@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ContactForm from '../components/ContactForm';
 import Header from '../components/Header';
 import { pillClass } from '../components/MoreInfo';
 
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Kontakt | Bayern-Rümpelprofis',
   description:
     'Kontaktieren Sie Bayern-Rümpelprofis in München per Telefon, WhatsApp oder E-Mail und vereinbaren Sie eine kostenlose Besichtigung.',
+  alternates: { canonical: '/kontakt' },
 };
 
 const cardClass = 'rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20';
@@ -38,6 +40,11 @@ export default function KontaktPage() {
             <a href="mailto:Info@bayern-ruempelprofis.de" className={pillClass}>E-Mail schreiben</a>
           </section>
         </div>
+
+        <section id="formular" className={`${cardClass} mt-8`}>
+          <h2 className="text-xl font-semibold text-white mb-6">Nachricht senden</h2>
+          <ContactForm />
+        </section>
 
         <section className={`${cardClass} mt-8`}>
           <h2 className="text-xl font-semibold text-white mb-3">Adresse</h2>

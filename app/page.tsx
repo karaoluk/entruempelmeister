@@ -1,8 +1,16 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from './components/Header';
 import MoreInfo, { pillClass } from './components/MoreInfo';
+
+export const metadata: Metadata = {
+  title: 'Entrümpelung & Haushaltsauflösung München | Bayern-Rümpelprofis',
+  description:
+    'Entrümpelung, Haushaltsauflösung und Entsorgung in München und Umgebung. Kostenlose Besichtigung und besenreine Übergabe. Jetzt unverbindlich anfragen.',
+  alternates: { canonical: '/' },
+};
 
 export default function HomePage() {
   return (
@@ -11,12 +19,13 @@ export default function HomePage() {
       <Header />
 
       <main className="mx-auto max-w-6xl px-6 py-12 space-y-20">
-        <section id="hero" className="relative rounded-2xl overflow-hidden bg-[url('/images/Screenshot_20260704-181501.png')] bg-cover bg-center">
+        <section id="hero" className="relative rounded-2xl overflow-hidden bg-[url('/images/anhaenger-moebel.webp')] bg-cover bg-center">
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
           <div className="relative z-10 max-w-6xl mx-auto px-6 py-16">
             <div className="max-w-4xl text-center mx-auto">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight tracking-tight text-white">Entrümpelung München mit Bayern-Rümpelprofis</h1>
               <p className="mt-4 text-lg md:text-xl text-slate-200">Professionelle Entrümpelung München, Wohnungsauflösung und Hausauflösung in München &amp; Umgebung — schnell, zuverlässig und besenrein.</p>
+              <p className="mt-4 mx-auto max-w-2xl rounded-xl bg-black/60 px-4 py-3 text-base text-white">Wir führen Aufträge selbst aus oder vermitteln sie an selbstständige Handwerksbetriebe. Ihren Vertragspartner nennen wir Ihnen vor Vertragsschluss.</p>
 
 <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
   <a href="https://wa.me/491639603781" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-green-600 hover:bg-green-700">
@@ -55,17 +64,17 @@ export default function HomePage() {
                   <div className="md:flex-1">
                     <h3 className="text-2xl font-bold text-emerald-400 mb-4">Entrümpelung München</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-                      <Image src="/images/Screenshot_20260630-195232.png" alt="Entrümpelung Bestand 1" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195322.png" alt="Entrümpelung Bestand 2" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195416.png" alt="Entrümpelung Bestand 3" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195437.png" alt="Entrümpelung Bestand 4" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195452.png" alt="Entrümpelung Bestand 5" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181501.png" alt="Entrümpelung Neu 1" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181558.png" alt="Entrümpelung Neu 2" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181654.png" alt="Entrümpelung Neu 3" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181715.png" alt="Entrümpelung Neu 4" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181733.png" alt="Entrümpelung Neu 5" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181746.png" alt="Entrümpelung Neu 6" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/transporter-beladen.webp" alt="Beladener Transporter mit Möbeln und Hausrat" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/dachzimmer-geraeumt.webp" alt="Leer geräumtes Dachzimmer mit Holzboden" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/kueche-geraeumt.webp" alt="Leer geräumte Küche" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/zimmer-dielenboden.webp" alt="Leer geräumtes Zimmer mit Dielenboden" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/zimmer-dachschraege.webp" alt="Leer geräumtes Zimmer mit Dachschräge" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/anhaenger-moebel.webp" alt="Anhänger mit Möbelteilen" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/garage-geraeumt.webp" alt="Leer geräumte Garage" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/ladung-teppiche.webp" alt="Teppiche und Möbelteile auf der Ladefläche" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/raum-geraeumt.webp" alt="Leer geräumter Raum mit Heizkörper" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/ladung-gesichert.webp" alt="Mit einem Netz gesicherte Ladung" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/anhaenger-abfahrt.webp" alt="Voll beladener Anhänger vor der Abfahrt" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
                     </div>
                   </div>
 
@@ -91,7 +100,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195232.png" alt="Entsorgung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/transporter-beladen.webp" alt="Entsorgung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Entsorgung</h3>
@@ -102,7 +111,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195213.png" alt="Hausauflösung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/hausaufloesung-ladung.webp" alt="Hausauflösung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausauflösung</h3>
@@ -113,7 +122,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195416.png" alt="Hausreinigung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/kueche-geraeumt.webp" alt="Hausreinigung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausreinigung</h3>
@@ -124,7 +133,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <a href="/gartenarbeit" className="block h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260704-185646.png" alt="Gartenarbeit" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/gartenarbeit.webp" alt="Gartenarbeit" width={640} height={384} className="w-full h-full object-cover object-center" />
               </a>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Gartenarbeit</h3>
@@ -135,7 +144,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/PXL_20260601_101049822_1.jpg" alt="Renovierung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/renovierung-bohrhammer.webp" alt="Renovierung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Renovierung</h3>
@@ -196,7 +205,7 @@ export default function HomePage() {
               <p className="text-slate-300 mb-4">Erreichen Sie uns bequem per Telefon oder E-Mail für Ihr Anliegen.</p>
               <ul className="text-slate-300 space-y-3 mb-6">
                 <li><span className="block text-slate-400">Firma</span><span className="text-slate-200">Bayern-Rümpelprofis</span></li>
-                <li><span className="block text-slate-400">Adress</span><span className="text-slate-200">Am Hedernfeld 26</span></li>
+                <li><span className="block text-slate-400">Adresse</span><span className="text-slate-200">Am Hedernfeld 26</span></li>
                 <li><span className="block text-slate-400">&nbsp;</span><span className="text-slate-200">81375 München</span></li>
                 <li><span className="block text-slate-400">Telefon</span><a href="tel:+491639603781" className="text-emerald-400 hover:underline">+49 163 9603781</a></li>
                 <li><span className="block text-slate-400">E-Mail</span><a href="mailto:Info@bayern-ruempelprofis.de" className="text-emerald-400 hover:underline">Info@bayern-ruempelprofis.de</a></li>
@@ -219,21 +228,21 @@ export default function HomePage() {
         <section id="social" className="py-12 px-6 max-w-5xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center space-x-4">
-              <a href="https://www.instagram.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+              <a href="https://www.instagram.com/ruempelprofis.de/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
                   <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7.25a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5zm0 1.5a3.25 3.25 0 1 0 0 6.5 3.25 3.25 0 0 0 0-6.5zM17.75 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" />
                 </svg>
               </a>
 
-              <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+              <a href="https://www.tiktok.com/@egemo._" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
-                  <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07C1.86 17.02 5.85 21.16 10.58 21.93v-7.2H8.08v-3.67h2.5V9.1c0-2.47 1.46-3.82 3.7-3.82 1.07 0 2.18.19 2.18.19v2.4h-1.23c-1.21 0-1.59.75-1.59 1.52v1.8h2.71l-.43 3.67h-2.28v7.2c4.73-.77 8.72-4.91 8.72-9.86z" />
+                  <path d="M16 3c.3 2.3 1.7 3.9 4 4.1v3a7.6 7.6 0 0 1-4-1.3v6.4A5.8 5.8 0 1 1 10.2 9.4c.3 0 .6 0 .9.1v3.2a2.7 2.7 0 1 0 1.8 2.5V3H16z" />
                 </svg>
               </a>
 
-              <a href="https://www.tiktok.com/@yourpage" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+              <a href="https://www.facebook.com/profile.php?id=61597909689557" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
-                  <path d="M12.75 2v6.22a4.5 4.5 0 1 0 4.5 4.5V8.5a6 6 0 1 1-6-6h. -0z" />
+                  <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07C1.86 17.02 5.85 21.16 10.58 21.93v-7.2H8.08v-3.67h2.5V9.1c0-2.47 1.46-3.82 3.7-3.82 1.07 0 2.18.19 2.18.19v2.4h-1.23c-1.21 0-1.59.75-1.59 1.52v1.8h2.71l-.43 3.67h-2.28v7.2c4.73-.77 8.72-4.91 8.72-9.86z" />
                 </svg>
               </a>
             </div>
