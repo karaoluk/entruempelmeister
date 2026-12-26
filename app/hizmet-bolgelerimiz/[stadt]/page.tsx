@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ stadt: st
   if (!name) return {}
 
   return {
-    title: `Entrümpelung & Hausauflösung in ${name} | Entrümpelmeister`,
+    title: `Entrümpelung & Hausauflösung in ${name} | Bayern-Rümpelprofis`,
     description: `Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in ${name}. Kostenlose Besichtigung, transparentes Festpreisangebot, schnelle Termine.`,
   }
 }
