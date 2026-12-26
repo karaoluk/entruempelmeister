@@ -233,6 +233,18 @@ export default function HomePage() {
                   <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7.25a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5zm0 1.5a3.25 3.25 0 1 0 0 6.5 3.25 3.25 0 0 0 0-6.5zM17.75 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" />
                 </svg>
               </a>
+
+              <a href="https://www.tiktok.com/@egemo._" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
+                  <path d="M16 3c.3 2.3 1.7 3.9 4 4.1v3a7.6 7.6 0 0 1-4-1.3v6.4A5.8 5.8 0 1 1 10.2 9.4c.3 0 .6 0 .9.1v3.2a2.7 2.7 0 1 0 1.8 2.5V3H16z" />
+                </svg>
+              </a>
+
+              <a href="https://www.facebook.com/share/p/1AAo47Bee9/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
+                  <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07C1.86 17.02 5.85 21.16 10.58 21.93v-7.2H8.08v-3.67h2.5V9.1c0-2.47 1.46-3.82 3.7-3.82 1.07 0 2.18.19 2.18.19v2.4h-1.23c-1.21 0-1.59.75-1.59 1.52v1.8h2.71l-.43 3.67h-2.28v7.2c4.73-.77 8.72-4.91 8.72-9.86z" />
+                </svg>
+              </a>
             </div>
           </div>
         </section>
