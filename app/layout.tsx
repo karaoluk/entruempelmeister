@@ -14,7 +14,8 @@ export default function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    'name': 'Firma Karaoluk - Bayern-Rümpelprofis',
+    'name': 'Bayern-Rümpelprofis',
+    'legalName': 'Firma Karaoluk',
     'image': 'https://bayern-ruempelprofis.de/favicon.ico',
     '@id': 'https://bayern-ruempelprofis.de',
     'url': 'https://bayern-ruempelprofis.de',

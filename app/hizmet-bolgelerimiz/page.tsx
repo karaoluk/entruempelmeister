@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
+import Header from '../components/Header'
 import Accordion from './Accordion'
 import FAQ from '../components/FAQ'
 import { sections } from './cities'
@@ -12,8 +13,9 @@ export const metadata = {
 
 export default function EinsatzgebietePage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 py-12">
-      <main className="mx-auto max-w-5xl px-6">
+    <div className="min-h-screen bg-slate-950 text-slate-100">
+      <Header />
+      <main className="mx-auto max-w-5xl px-6 py-12">
         <header className="mb-8 text-center">
           <h1 className="text-3xl md:text-4xl font-bold">Unsere Einsatzgebiete im Raum München</h1>
           <p className="mt-2 text-slate-300 max-w-3xl mx-auto">

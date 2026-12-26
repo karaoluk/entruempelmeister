@@ -1,21 +1,10 @@
 import React from 'react';
-import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function ImpressumPage() {
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">
-      <header className="sticky top-0 z-40 bg-slate-950/70 backdrop-blur-sm border-b border-slate-800">
-        <div className="mx-auto max-w-6xl px-6 py-4 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <Link href="/" className="text-xl font-extrabold text-white hover:text-emerald-300">Makler Bonus</Link>
-          <nav className="flex flex-wrap items-center gap-4 text-slate-200">
-            <Link href="/" className="hover:underline">Startseite</Link>
-            <Link href="/#kontakt" className="hover:underline">Kontakt</Link>
-            <Link href="/faq" className="hover:underline">FAQ</Link>
-            <Link href="/agb" className="hover:underline">AGB</Link>
-            <Link href="/datenschutz" className="hover:underline">Datenschutz</Link>
-          </nav>
-        </div>
-      </header>
+      <Header />
 
       <main className="mx-auto max-w-5xl px-6 py-16 space-y-10">
         <section className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
@@ -23,7 +12,7 @@ export default function ImpressumPage() {
           <div className="space-y-6 text-slate-300">
             <div>
               <h2 className="text-xl font-semibold text-white mb-2">Anbieter</h2>
-              <p>Makler Bonus / EntrümpelMeister</p>
+              <p>Bayern-Rümpelprofis</p>
             </div>
             <div>
               <h2 className="text-xl font-semibold text-white mb-2">Geschäftsführer</h2>

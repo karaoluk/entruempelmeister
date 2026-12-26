@@ -1,13 +1,10 @@
-'use client';
-
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from './components/Header';
+import MoreInfo, { pillClass } from './components/MoreInfo';
 
 export default function HomePage() {
-  const [cookieBannerVisible, setCookieBannerVisible] = useState(true);
-
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100">
       <div id="top" />
@@ -18,7 +15,7 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
           <div className="relative z-10 max-w-6xl mx-auto px-6 py-16">
             <div className="max-w-4xl text-center mx-auto">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight tracking-tight text-white">Entrümpelung München vom Entrümpelmeister</h1>
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight tracking-tight text-white">Entrümpelung München mit Bayern-Rümpelprofis</h1>
               <p className="mt-4 text-lg md:text-xl text-slate-200">Professionelle Entrümpelung München, Wohnungsauflösung und Hausauflösung in München &amp; Umgebung — schnell, zuverlässig und besenrein.</p>
 
 <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
@@ -99,7 +96,7 @@ export default function HomePage() {
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Entsorgung</h3>
                 <p className="text-slate-300 mb-6">Fachgerechte Entsorgung von Sperrmüll, Elektro- und Sonderabfall nach den geltenden Vorschriften.</p>
-                <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+                <MoreInfo>Wir entsorgen Möbel, Sperrmüll, Elektrogeräte, Haushaltsgeräte, Teppiche, Matratzen, Holz, Metall, Kunststoffe, Gartenabfälle und viele weitere Materialien. Alle Abfälle werden getrennt und umweltgerecht entsorgt oder recycelt.</MoreInfo>
               </div>
             </div>
 
@@ -110,7 +107,7 @@ export default function HomePage() {
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausauflösung</h3>
                 <p className="text-slate-300 mb-6">Komplette Haus- und Wohnungsauflösungen inklusive Entrümpelung, Demontage und logistischem Transport.</p>
-                <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+                <MoreInfo>Eine Haushaltsauflösung umfasst die vollständige Räumung einer Wohnung oder eines Hauses inklusive Keller, Dachboden und Garage. Gut erhaltene Möbel können nach Absprache auf den Gesamtpreis angerechnet werden.</MoreInfo>
               </div>
             </div>
 
@@ -121,7 +118,7 @@ export default function HomePage() {
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausreinigung</h3>
                 <p className="text-slate-300 mb-6">Professionelle und schnelle Reinigung für Ihr Zuhause – hygienisch und zuverlässig.</p>
-                <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+                <MoreInfo>Nach einer Räumung übernehmen wir auf Wunsch eine professionelle Endreinigung. Auch bei stark verschmutzten Wohnungen bieten wir zusätzlich Reinigungs-, Desinfektions- und Geruchsneutralisationsarbeiten an.</MoreInfo>
               </div>
             </div>
 
@@ -143,7 +140,7 @@ export default function HomePage() {
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Renovierung</h3>
                 <p className="text-slate-300 mb-6">Fachgerechte Renovierung und Instandsetzung für Ihre Räumlichkeiten.</p>
-                <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+                <Link href="/kontakt" className={pillClass}>Renovierung anfragen</Link>
               </div>
             </div>
           </div>
@@ -154,18 +151,18 @@ export default function HomePage() {
           <div className="grid gap-8 md:grid-cols-3">
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Unser Team</h3>
-              <p className="text-slate-300 mb-6">EntrümpelMeister ist ein lokales Team aus München. Wir legen großen Wert auf Qualität und Pünktlichkeit.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <p className="text-slate-300 mb-6">Bayern-Rümpelprofis ist ein lokales Team aus München. Wir legen großen Wert auf Qualität und Pünktlichkeit.</p>
+              <Link href="/kontakt" className={pillClass}>Kontakt aufnehmen</Link>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Warum wir?</h3>
               <p className="text-slate-300 mb-6">Verlässlich, schnell und kundenorientiert – Ihre Zufriedenheit ist unser oberstes Ziel.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <MoreInfo>Kostenlose Besichtigung, transparentes Festpreisangebot ohne versteckte Kosten, schnelle Termine, fachgerechte Entsorgung und besenreine Übergabe – für Privat- und Gewerbekunden.</MoreInfo>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Schneller Support</h3>
               <p className="text-slate-300 mb-6">Wir beantworten Ihre Fragen schnell und finden die passende Lösung für Ihr Projekt.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <a href="https://wa.me/491639603781" target="_blank" rel="noopener noreferrer" className={pillClass}>Per WhatsApp fragen</a>
             </div>
           </div>
         </section>
@@ -176,17 +173,17 @@ export default function HomePage() {
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Festpreis</h3>
               <p className="text-slate-300 mb-6">Klare Preise ohne versteckte Kosten – faire und transparente Abrechnung.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <MoreInfo>Die Kosten richten sich nach Größe des Objekts, Menge des Hausrats, Arbeitsaufwand und Entsorgungskosten. Auch Etage, Aufzug oder schwer zugängliche Bereiche spielen eine Rolle. Nach der kostenlosen Besichtigung erhalten Sie ein transparentes Festpreisangebot.</MoreInfo>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Kostenlose Besichtigung</h3>
               <p className="text-slate-300 mb-6">Wir prüfen vor Ort den Bedarf und erstellen ein passendes Angebot für Sie.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <Link href="/kontakt" className={pillClass}>Besichtigung vereinbaren</Link>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Garantie</h3>
               <p className="text-slate-300 mb-6">Zufriedenheit nach Abschluss garantiert – wir lassen Sie nicht allein.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <MoreInfo>Nach Abschluss aller Arbeiten übergeben wir Ihre Wohnung, Ihr Haus oder Ihre Gewerbefläche vollständig geräumt und besenrein.</MoreInfo>
             </div>
           </div>
         </section>
@@ -198,23 +195,23 @@ export default function HomePage() {
               <h3 className="text-xl font-semibold text-white mb-3">Kontakt</h3>
               <p className="text-slate-300 mb-4">Erreichen Sie uns bequem per Telefon oder E-Mail für Ihr Anliegen.</p>
               <ul className="text-slate-300 space-y-3 mb-6">
-                <li><span className="block text-slate-400">Firma</span><span className="text-slate-200">Firma Karaoluk</span></li>
+                <li><span className="block text-slate-400">Firma</span><span className="text-slate-200">Bayern-Rümpelprofis</span></li>
                 <li><span className="block text-slate-400">Adress</span><span className="text-slate-200">Am Hedernfeld 26</span></li>
                 <li><span className="block text-slate-400">&nbsp;</span><span className="text-slate-200">81375 München</span></li>
                 <li><span className="block text-slate-400">Telefon</span><a href="tel:+491639603781" className="text-emerald-400 hover:underline">+49 163 9603781</a></li>
                 <li><span className="block text-slate-400">E-Mail</span><a href="mailto:Info@bayern-ruempelprofis.de" className="text-emerald-400 hover:underline">Info@bayern-ruempelprofis.de</a></li>
               </ul>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <Link href="/kontakt" className={pillClass}>Alle Kontaktwege</Link>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Standort</h3>
               <p className="text-slate-300 mb-6">Wir sind in München und Umgebung für Sie vor Ort im Einsatz.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <Link href="/hizmet-bolgelerimiz" className={pillClass}>Einsatzgebiete ansehen</Link>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Kundensupport</h3>
               <p className="text-slate-300 mb-6">Unser Team unterstützt Sie kompetent bei allen Fragen rund um Ihr Projekt.</p>
-              <button className="rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">Mehr erfahren</button>
+              <Link href="/faq" className={pillClass}>Häufige Fragen</Link>
             </div>
           </div>
         </section>
@@ -245,7 +242,7 @@ export default function HomePage() {
 
         <footer className="border-t border-slate-800 bg-slate-950/70 py-8">
           <div className="mx-auto max-w-6xl px-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-slate-400">
-            <p className="text-sm">© 2026 Makler Bonus / EntrümpelMeister. Alle Rechte vorbehalten.</p>
+            <p className="text-sm">© 2026 Bayern-Rümpelprofis. Alle Rechte vorbehalten.</p>
             <div className="flex flex-wrap items-center gap-4 text-sm">
               <Link href="/impressum" className="text-emerald-400 hover:text-emerald-300">Impressum</Link>
               <Link href="/datenschutz" className="text-slate-200 hover:text-emerald-300">Datenschutz</Link>
@@ -264,47 +261,6 @@ export default function HomePage() {
         </svg>
         <span className="hidden sm:inline text-white">Mit WhatsApp kontaktieren</span>
       </a>
-
-      {cookieBannerVisible && (
-        <div
-          style={{
-            position: 'fixed',
-            bottom: 0,
-            left: 0,
-            right: 0,
-            zIndex: 999999,
-            backgroundColor: '#111827',
-            color: '#ffffff',
-            padding: '16px 24px',
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            gap: '16px',
-            flexWrap: 'wrap',
-            boxShadow: '0 -4px 6px -1px rgba(0, 0, 0, 0.1)',
-          }}
-        >
-          <div style={{ fontSize: '14px', maxWidth: '700px' }}>
-            Wir verwenden Cookies, um Ihnen die bestmögliche Erfahrung auf unserer Website zu bieten. Durch die Nutzung unserer Website erklären Sie sich damit einverstanden.
-          </div>
-          <div style={{ display: 'flex', gap: '10px' }}>
-            <button
-              onClick={() => setCookieBannerVisible(false)}
-              style={{
-                backgroundColor: '#10B981',
-                color: '#ffffff',
-                border: 'none',
-                padding: '8px 16px',
-                borderRadius: '6px',
-                cursor: 'pointer',
-                fontWeight: 'bold',
-              }}
-            >
-              Alle akzeptieren
-            </button>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

@@ -11,7 +11,7 @@ export default function AGBPage() {
           <h1 className="text-center text-3xl font-bold mb-8 text-emerald-400">Allgemeine Geschäftsbedingungen (AGB)</h1>
           <div className="prose prose-invert text-slate-300 max-w-3xl mx-auto">
             <h3>1. Geltungsbereich</h3>
-            <p>Diese AGB gelten für sämtliche Verträge zwischen dem Auftraggeber und EntrümpelMeister über Entrümpelungs-, Entsorgungs- und Reinigungsleistungen.</p>
+            <p>Diese AGB gelten für sämtliche Verträge zwischen dem Auftraggeber und Bayern-Rümpelprofis (Firma Karaoluk) über Entrümpelungs-, Entsorgungs- und Reinigungsleistungen.</p>
 
             <h3>2. Leistungsumfang</h3>
             <p>Der Umfang der zu erbringenden Leistungen ergibt sich aus dem Angebot und der Leistungsbeschreibung. Zusätzliche Leistungen werden gesondert vergütet.</p>
