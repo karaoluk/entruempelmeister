@@ -44,7 +44,7 @@ export default function HomePage() {
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white/10">✓</span>
-                  <span className="font-medium">Festpreisgarantie</span>
+                  <span className="font-medium">Kostenloses Angebot</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <span className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-white/10">✓</span>
@@ -88,7 +88,7 @@ export default function HomePage() {
                       <li><strong className="text-slate-200">Garagen- und Dachbodenräumungen:</strong> Wir befreien Ihre Abstellflächen von Altlasten.</li>
                       <li><strong className="text-slate-200">Besenreine Übergabe:</strong> Wir hinterlassen Ihre Räumlichkeiten sauber und ordentlich für eine reibungslose Übergabe.</li>
                     </ul>
-                    <p className="text-slate-300 mt-4">Egal ob Privat oder Gewerbe – wir garantieren Ihnen eine zuverlässige, diskrete und schnelle Abwicklung.</p>
+                    <p className="text-slate-300 mt-4">Egal ob Privat oder Gewerbe – wir legen Wert auf eine zuverlässige, diskrete und schnelle Abwicklung.</p>
                     <div className="mt-6">
                       <a href="https://wa.me/491639603781" target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 hover:bg-emerald-400 transition">Entrümpelung München per WhatsApp</a>
                     </div>
@@ -166,7 +166,7 @@ export default function HomePage() {
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Warum wir?</h3>
               <p className="text-slate-300 mb-6">Verlässlich, schnell und kundenorientiert – Ihre Zufriedenheit ist unser oberstes Ziel.</p>
-              <MoreInfo>Kostenlose Besichtigung, transparentes Festpreisangebot ohne versteckte Kosten, schnelle Termine, fachgerechte Entsorgung und besenreine Übergabe – für Privat- und Gewerbekunden.</MoreInfo>
+              <MoreInfo>Kostenlose Besichtigung, transparentes Angebot, schnelle Termine, fachgerechte Entsorgung und besenreine Übergabe – für Privat- und Gewerbekunden.</MoreInfo>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Schneller Support</h3>
@@ -180,9 +180,9 @@ export default function HomePage() {
           <h2 className="text-center text-4xl font-bold mb-10 text-emerald-400">Preise</h2>
           <div className="grid gap-8 md:grid-cols-3">
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
-              <h3 className="text-xl font-semibold text-white mb-3">Festpreis</h3>
-              <p className="text-slate-300 mb-6">Klare Preise ohne versteckte Kosten – faire und transparente Abrechnung.</p>
-              <MoreInfo>Die Kosten richten sich nach Größe des Objekts, Menge des Hausrats, Arbeitsaufwand und Entsorgungskosten. Auch Etage, Aufzug oder schwer zugängliche Bereiche spielen eine Rolle. Nach der kostenlosen Besichtigung erhalten Sie ein transparentes Festpreisangebot.</MoreInfo>
+              <h3 className="text-xl font-semibold text-white mb-3">Transparentes Angebot</h3>
+              <p className="text-slate-300 mb-6">Sie kennen den Preis und Ihren Vertragspartner, bevor Sie sich entscheiden.</p>
+              <MoreInfo>Die Kosten richten sich nach Größe des Objekts, Menge des Hausrats, Arbeitsaufwand und Entsorgungskosten. Auch Etage, Aufzug oder schwer zugängliche Bereiche spielen eine Rolle. Übernehmen wir den Auftrag selbst, erhalten Sie von uns einen Festpreis als Endpreis; nach § 19 UStG berechnen wir keine Umsatzsteuer. Bei vermittelten Aufträgen kommt das Angebot vom Handwerksbetrieb.</MoreInfo>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
               <h3 className="text-xl font-semibold text-white mb-3">Kostenlose Besichtigung</h3>
@@ -190,9 +190,9 @@ export default function HomePage() {
               <Link href="/kontakt" className={pillClass}>Besichtigung vereinbaren</Link>
             </div>
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 p-8 shadow-lg shadow-black/20">
-              <h3 className="text-xl font-semibold text-white mb-3">Garantie</h3>
-              <p className="text-slate-300 mb-6">Zufriedenheit nach Abschluss garantiert – wir lassen Sie nicht allein.</p>
-              <MoreInfo>Nach Abschluss aller Arbeiten übergeben wir Ihre Wohnung, Ihr Haus oder Ihre Gewerbefläche vollständig geräumt und besenrein.</MoreInfo>
+              <h3 className="text-xl font-semibold text-white mb-3">Besenreine Übergabe</h3>
+              <p className="text-slate-300 mb-6">Nach der Räumung sind die vereinbarten Räume leer und grob gefegt.</p>
+              <MoreInfo>Das gilt für Aufträge, die wir selbst übernehmen. Bei vermittelten Aufträgen vereinbaren Sie den Leistungsumfang direkt mit dem Handwerksbetrieb.</MoreInfo>
             </div>
           </div>
         </section>
@@ -256,6 +256,7 @@ export default function HomePage() {
               <Link href="/impressum" className="text-emerald-400 hover:text-emerald-300">Impressum</Link>
               <Link href="/datenschutz" className="text-slate-200 hover:text-emerald-300">Datenschutz</Link>
               <Link href="/agb" className="text-slate-200 hover:text-emerald-300">AGB</Link>
+              <Link href="/widerruf" className="text-slate-200 hover:text-emerald-300">Widerruf</Link>
               <Link href="/vermittlungsbedingungen/kunden" className="text-slate-200 hover:text-emerald-300">Vermittlung: Kunden</Link>
               <Link href="/vermittlungsbedingungen/handwerker" className="text-slate-200 hover:text-emerald-300">Vermittlung: Handwerksbetriebe</Link>
               <Link href="/faq" className="text-slate-200 hover:text-emerald-300">FAQ</Link>

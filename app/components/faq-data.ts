@@ -1,15 +1,15 @@
 export const faqItems: { q: string; a: string }[] = [
   {
     q: 'Was kostet eine Entrümpelung in {stadt}?',
-    a: 'Die Kosten einer Entrümpelung richten sich nach der Größe des Objekts, der Menge des Hausrats, dem Arbeitsaufwand sowie den Entsorgungskosten. Auch Faktoren wie Etage, Aufzug oder schwer zugängliche Bereiche spielen eine Rolle. Nach einer kostenlosen Besichtigung erhalten Sie von uns ein transparentes Festpreisangebot. Es entstehen keine versteckten Kosten und keine nachträglichen Überraschungen.',
+    a: 'Die Kosten einer Entrümpelung richten sich nach der Größe des Objekts, der Menge des Hausrats, dem Arbeitsaufwand sowie den Entsorgungskosten. Auch Faktoren wie Etage, Aufzug oder schwer zugängliche Bereiche spielen eine Rolle. Nach einer kostenlosen Besichtigung erhalten Sie ein transparentes Angebot. Übernehmen wir den Auftrag selbst, nennen wir Ihnen einen Festpreis. Vermitteln wir den Auftrag, kommt das Angebot vom Handwerksbetrieb.',
   },
   {
     q: 'Ist die Besichtigung kostenlos?',
-    a: 'Ja. Die Besichtigung ist für Sie vollkommen kostenlos und unverbindlich. Vor Ort verschaffen wir uns einen Überblick über den Umfang der Arbeiten und erstellen anschließend ein individuelles Festpreisangebot. Sie entscheiden danach ganz in Ruhe, ob Sie unser Angebot annehmen möchten.',
+    a: 'Ja. Die Besichtigung ist für Sie vollkommen kostenlos und unverbindlich. Vor Ort verschaffen wir uns einen Überblick über den Umfang der Arbeiten. Anschließend erhalten Sie ein individuelles Angebot von uns oder vom vermittelten Handwerksbetrieb. Sie entscheiden danach ganz in Ruhe, ob Sie es annehmen möchten.',
   },
   {
     q: 'Wie läuft eine Entrümpelung ab?',
-    a: 'Zunächst vereinbaren wir einen kostenlosen Besichtigungstermin. Danach erhalten Sie ein unverbindliches Festpreisangebot. Nach Ihrer Zusage kümmern wir uns um die komplette Räumung, Demontage von Möbeln, den Abtransport sowie die fachgerechte Entsorgung aller Gegenstände. Zum Abschluss wird das Objekt besenrein übergeben.',
+    a: 'Zunächst vereinbaren wir einen kostenlosen Besichtigungstermin. Danach erhalten Sie ein Angebot und erfahren, ob wir selbst oder ein vermittelter Handwerksbetrieb Ihr Vertragspartner ist. Ihr Vertragspartner übernimmt die vereinbarte Räumung, die Demontage von Möbeln, den Abtransport und die fachgerechte Entsorgung. Zum Abschluss wird das Objekt besenrein übergeben.',
   },
   {
     q: 'Wie lange dauert eine Entrümpelung oder Haushaltsauflösung?',
@@ -49,6 +49,6 @@ export const faqItems: { q: string; a: string }[] = [
   },
   {
     q: 'Warum sollten Sie sich für uns entscheiden?',
-    a: '✔ Kostenlose Besichtigung\n✔ Transparentes Festpreisangebot\n✔ Keine versteckten Kosten\n✔ Schnelle Termine\n✔ Fachgerechte Entsorgung nach gesetzlichen Vorgaben\n✔ Zuverlässiges und erfahrenes Team\n✔ Besenreine Übergabe\n✔ Privat- und Gewerbekunden willkommen',
+    a: '✔ Kostenlose Besichtigung\n✔ Transparentes Angebot\n✔ Schnelle Termine\n✔ Fachgerechte Entsorgung nach gesetzlichen Vorgaben\n✔ Zuverlässiges und erfahrenes Team\n✔ Besenreine Übergabe\n✔ Privat- und Gewerbekunden willkommen',
   },
 ]

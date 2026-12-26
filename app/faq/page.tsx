@@ -20,7 +20,7 @@ export default function FAQPage() {
           <div className="space-y-8 max-w-4xl mx-auto text-slate-300">
             <div>
               <h3 className="text-xl font-semibold text-white">1. Bieten Sie eine kostenlose Entrümpelungs-Besichtigung in München an?</h3>
-              <p className="mt-2">Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München und nahegelegene Bayern-Regionen vorbei, um ein genaues Festpreisangebot zu erstellen.</p>
+              <p className="mt-2">Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München und nahegelegene Bayern-Regionen vorbei, um den Aufwand für ein genaues Angebot zu ermitteln.</p>
             </div>
             <div>
               <h3 className="text-xl font-semibold text-white">2. Wohin werden die entrümpelten Gegenstände und Abfälle transportiert?</h3>
@@ -51,7 +51,7 @@ export default function FAQPage() {
                     'name': 'Bieten Sie eine kostenlose Entrümpelungs-Besichtigung in München an?',
                     'acceptedAnswer': {
                       '@type': 'Answer',
-                      'text': 'Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München und nahegelegene Bayern-Regionen vorbei, um ein genaues Festpreisangebot zu erstellen.'
+                      'text': 'Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München und nahegelegene Bayern-Regionen vorbei, um den Aufwand für ein genaues Angebot zu ermitteln.'
                     }
                   },
                   {
