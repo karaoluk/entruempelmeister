@@ -21,25 +21,27 @@ export default function AGBPage() {
           <h1 className="text-center text-2xl sm:text-3xl font-bold mb-8 text-emerald-400">Allgemeine Geschäftsbedingungen (AGB)</h1>
           <div className="max-w-3xl mx-auto space-y-10 text-slate-300 leading-7">
             <Paragraph title="§ 1 Geltungsbereich">
-              <p>Diese AGB gelten für Verträge über Entrümpelung, Haushaltsauflösung, Entsorgung, Reinigung und weitere im Angebot genannte Leistungen zwischen Bayern-Rümpelprofis, Firma Karaoluk, Am Hedernfeld 26, 81375 München („wir“) und dem Kunden.</p>
+              <p>(1) Diese AGB gelten für Verträge über Entrümpelung, Haushaltsauflösung, Entsorgung, Reinigung und weitere im Angebot genannte Leistungen zwischen Bayern-Rümpelprofis, Firma Karaoluk, Am Hedernfeld 26, 81375 München („wir“) und dem Kunden.</p>
+              <p>(2) Sie gelten nur, wenn wir selbst Vertragspartner des Kunden sind. Für Aufträge, die wir an selbstständige Handwerksbetriebe vermitteln, gilt § 3 Abs. 3.</p>
             </Paragraph>
 
             <Paragraph title="§ 2 Angebot und Vertragsschluss">
-              <p>(1) Die Besichtigung ist kostenlos und unverbindlich. Danach erhält der Kunde ein Festpreisangebot in Textform.</p>
-              <p>(2) Das Angebot nennt den Leistungsumfang, die betroffenen Räume, den Festpreis, eine vereinbarte Wertanrechnung und die Art der Ausführung nach § 3.</p>
-              <p>(3) Der Vertrag entsteht, wenn der Kunde das Angebot annimmt. Eine Anfrage über die Website ist noch kein Vertrag.</p>
+              <p>(1) Die Besichtigung ist kostenlos und unverbindlich. Übernehmen wir den Auftrag selbst, erhält der Kunde danach ein Festpreisangebot in Textform.</p>
+              <p>(2) Unser Angebot nennt den Leistungsumfang, die betroffenen Räume, den Festpreis, eine vereinbarte Wertanrechnung und die Art der Ausführung nach § 3.</p>
+              <p>(3) Der Vertrag entsteht, wenn der Kunde unser Angebot annimmt. Eine Anfrage über die Website ist noch kein Vertrag.</p>
             </Paragraph>
 
-            <Paragraph title="§ 3 Ausführung der Arbeiten">
-              <p>(1) Im Angebot steht, welche der beiden Ausführungsarten gilt:</p>
+            <Paragraph title="§ 3 Vertragspartner und Ausführung">
+              <p>(1) Vor Vertragsschluss teilen wir dem Kunden in Textform mit, ob wir den Auftrag selbst übernehmen (Absatz 2) oder an einen Handwerksbetrieb vermitteln (Absatz 3).</p>
+              <p>(2) <strong className="text-slate-100">Auftrag an Bayern-Rümpelprofis:</strong> Wir sind Vertragspartner des Kunden, und diese AGB gelten. Angebot und Rechnung kommen von uns. Im Angebot steht, wie wir den Auftrag ausführen:</p>
               <ul className="list-disc space-y-2 pl-6">
-                <li><strong className="text-slate-100">Eigene Ausführung:</strong> Wir führen die Arbeiten selbst oder mit von uns eingesetzten Handwerkern aus.</li>
-                <li><strong className="text-slate-100">Ausführung durch Subunternehmer:</strong> Wir beauftragen eine Fachfirma, die die Arbeiten ganz oder teilweise für uns ausführt.</li>
+                <li><strong className="text-slate-100">Eigene Ausführung:</strong> Wir führen die Arbeiten selbst aus.</li>
+                <li><strong className="text-slate-100">Ausführung durch Subunternehmer:</strong> Wir beauftragen einen Handwerksbetrieb oder eine Fachfirma, die die Arbeiten ganz oder teilweise für uns ausführt. Für ihre Arbeit sind wir gegenüber dem Kunden wie für unsere eigene verantwortlich.</li>
               </ul>
-              <p>(2) In beiden Fällen sind wir Vertragspartner und Ansprechpartner des Kunden. Der Kunde erhält das Angebot und die Rechnung von uns und zahlt an uns. Für die Arbeit der eingesetzten Handwerker und Subunternehmer sind wir wie für unsere eigene verantwortlich.</p>
-              <p>(3) Soll statt der eigenen Ausführung ein Subunternehmer tätig werden, informieren wir den Kunden vor Beginn der Arbeiten. Der vereinbarte Festpreis ändert sich dadurch nicht.</p>
-              <p>(4) Schließt der Kunde einen Vertrag unmittelbar mit einem Handwerksbetrieb, ist allein dieser Betrieb sein Vertragspartner. Für einen solchen Vertrag gelten diese AGB nicht. Wir weisen vorher ausdrücklich darauf hin, wenn wir einen Betrieb nur vermitteln.</p>
-              <p>(5) Wir übergeben die Räume besenrein, also geräumt und grob gefegt, sofern nichts anderes vereinbart ist.</p>
+              <p>(3) <strong className="text-slate-100">Vermittlung an einen Handwerksbetrieb:</strong> Der Kunde schließt den Vertrag über die Arbeiten unmittelbar mit dem Handwerksbetrieb, den wir ihm vorher mit Namen und Anschrift nennen. Dieser Betrieb ist allein für die Ausführung verantwortlich, stellt die Rechnung im eigenen Namen und erhält die Zahlung. Für diesen Vertrag gelten diese AGB nicht. Für unsere Vermittlung gelten gesonderte Vermittlungsbedingungen, die der Kunde vorher erhält.</p>
+              <p>(4) Ein Wechsel zwischen Absatz 2 und Absatz 3 ist nur mit ausdrücklicher Zustimmung des Kunden möglich.</p>
+              <p>(5) Soll bei einem Auftrag nach Absatz 2 statt der eigenen Ausführung ein Subunternehmer tätig werden, informieren wir den Kunden vor Beginn der Arbeiten. Der vereinbarte Festpreis ändert sich dadurch nicht.</p>
+              <p>(6) Bei Aufträgen nach Absatz 2 übergeben wir die Räume besenrein, also geräumt und grob gefegt, sofern nichts anderes vereinbart ist.</p>
             </Paragraph>
 
             <Paragraph title="§ 4 Mitwirkung des Kunden">
@@ -71,7 +73,7 @@ export default function AGBPage() {
             <Paragraph title="§ 9 Haftung und Versicherung">
               <p>(1) Wir haften unbeschränkt bei Vorsatz, grober Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit und nach dem Produkthaftungsgesetz.</p>
               <p>(2) Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten ist die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Wesentlich sind Pflichten, deren Erfüllung den Vertrag erst ermöglicht und auf die der Kunde vertrauen darf. Im Übrigen ist die Haftung für leichte Fahrlässigkeit ausgeschlossen.</p>
-              <p>(3) Die Absätze 1 und 2 gelten auch für das Verhalten der von uns eingesetzten Handwerker und Subunternehmer.</p>
+              <p>(3) Die Absätze 1 und 2 gelten auch für das Verhalten unserer Mitarbeiter und der von uns beauftragten Subunternehmer.</p>
               <p>(4) Gesetzliche Mängelrechte bleiben bestehen.</p>
               <p>(5) Wir unterhalten eine Betriebshaftpflichtversicherung.</p>
             </Paragraph>
