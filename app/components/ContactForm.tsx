@@ -17,63 +17,61 @@ const services = [
 // Bei diesen Leistungen fallen Gegenstände an, über deren Verbleib der Kunde entscheiden muss.
 const clearingServices = ["Entrümpelung", "Haushaltsauflösung", "Entsorgung"];
 
-type Status = "idle" | "sending" | "sent" | "error";
+const WHATSAPP_NUMBER = "491639603781";
+const EMAIL = "Info@bayern-ruempelprofis.de";
+
+type Channel = "whatsapp" | "email";
+type Prepared = { channel: Channel; url: string };
+
+/** Baut aus den Formularfeldern den Nachrichtentext. Die Zustimmung steht als Nachweis mit im Text. */
+function buildMessage(data: FormData) {
+  const get = (key: string) => String(data.get(key) ?? "").trim();
+  const gegenstaende = get("gegenstaende");
+  return [
+    "Anfrage über www.bayern-ruempelprofis.de",
+    "",
+    `Name: ${get("name")}`,
+    `E-Mail: ${get("email")}`,
+    get("phone") ? `Telefon: ${get("phone")}` : null,
+    `Leistung: ${get("service")}`,
+    gegenstaende
+      ? `Gegenstände bei Vermittlung: ${gegenstaende === "betrieb" ? "Alles durch den Betrieb" : "Übernahme durch Bayern-Rümpelprofis"}`
+      : null,
+    "",
+    get("message"),
+    "",
+    `Ich habe die AGB und die Vermittlungsbedingungen für Kunden gelesen und akzeptiere sie (Stand ${get("termsVersion")}).`,
+  ]
+    .filter((line) => line !== null)
+    .join("\n");
+}
 
 export default function ContactForm() {
-  const [status, setStatus] = useState<Status>("idle");
+  const [prepared, setPrepared] = useState<Prepared | null>(null);
   const [service, setService] = useState("");
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  // Die Website hat keinen Server für Formulare. Die Nachricht wird deshalb in WhatsApp oder im
+  // E-Mail-Programm vorbereitet, und der Kunde sendet sie dort selbst ab.
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const data = new URLSearchParams();
-    new FormData(e.currentTarget).forEach((value, key) => data.append(key, String(value)));
-    setStatus("sending");
-    try {
-      // Netlify Forms: Das Formular ist in public/__forms.html registriert.
-      const response = await fetch("/__forms.html", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: data.toString(),
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      setService("");
-      setStatus("sent");
-    } catch {
-      setStatus("error");
+    const submitter = (e.nativeEvent as SubmitEvent).submitter as HTMLButtonElement | null;
+    const channel: Channel = submitter?.value === "email" ? "email" : "whatsapp";
+    const data = new FormData(e.currentTarget);
+    const text = encodeURIComponent(buildMessage(data));
+    if (channel === "email") {
+      const subject = encodeURIComponent(`Anfrage: ${data.get("service")}`);
+      const url = `mailto:${EMAIL}?subject=${subject}&body=${text.replace(/%0A/g, "%0D%0A")}`;
+      setPrepared({ channel, url });
+      window.location.href = url;
+    } else {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+      setPrepared({ channel, url });
+      window.open(url, "_blank", "noopener,noreferrer");
     }
   }
 
-  if (status === "sent") {
-    return (
-      <div role="status" className="flex flex-col items-center justify-center gap-4 rounded-2xl border border-emerald-500/30 bg-emerald-500/10 px-8 py-16 text-center">
-        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500/20 ring-1 ring-emerald-500/40">
-          <svg className="h-7 w-7 text-emerald-400" viewBox="0 0 20 20" fill="currentColor">
-            <path fillRule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clipRule="evenodd" />
-          </svg>
-        </span>
-        <h3 className="text-lg font-semibold text-white">Vielen Dank für Ihre Anfrage!</h3>
-        <p className="text-sm text-zinc-400">
-          Ihre Nachricht ist bei uns eingegangen. Wir melden uns so schnell wie möglich bei Ihnen.
-        </p>
-        <button
-          onClick={() => setStatus("idle")}
-          className="mt-2 text-sm font-medium text-emerald-400 hover:text-emerald-300 transition-colors"
-        >
-          Neue Anfrage stellen →
-        </button>
-      </div>
-    );
-  }
-
   return (
-    <form onSubmit={handleSubmit} name="kontakt" method="POST" action="/__forms.html" className="flex flex-col gap-5">
-      <input type="hidden" name="form-name" value="kontakt" />
-      <p className="sr-only" aria-hidden="true">
-        <label>
-          Bitte nicht ausfüllen: <input name="bot-field" tabIndex={-1} autoComplete="off" />
-        </label>
-      </p>
-
+    <form onSubmit={handleSubmit} onChange={() => setPrepared(null)} className="flex flex-col gap-5">
       {/* Name + E-Mail */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div className="flex flex-col gap-1.5">
@@ -163,11 +161,18 @@ export default function ContactForm() {
 
       <KundeConsent showGegenstaende={clearingServices.includes(service)} />
 
-      {status === "error" ? (
-        <p role="alert" className="rounded-xl border border-red-500/50 bg-red-500/10 px-4 py-3 text-sm leading-6 text-red-200">
-          Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt:{" "}
-          <a href="tel:+491639603781" className="underline">+49 163 9603781</a> oder{" "}
-          <a href="mailto:Info@bayern-ruempelprofis.de" className="underline">Info@bayern-ruempelprofis.de</a>.
+      {prepared ? (
+        <p role="status" className="rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm leading-6 text-emerald-100">
+          <strong>Fast fertig:</strong> Ihre Nachricht ist vorbereitet. Bitte senden Sie sie jetzt{" "}
+          {prepared.channel === "email" ? "in Ihrem E-Mail-Programm" : "in WhatsApp"} ab. Erst dann erreicht sie uns.{" "}
+          <a
+            href={prepared.url}
+            target={prepared.channel === "email" ? undefined : "_blank"}
+            rel="noopener noreferrer"
+            className="font-semibold underline"
+          >
+            {prepared.channel === "email" ? "E-Mail-Programm erneut öffnen" : "WhatsApp erneut öffnen"}
+          </a>
         </p>
       ) : null}
 
@@ -180,28 +185,22 @@ export default function ContactForm() {
           </a>
           .
         </p>
-        <button
-          type="submit"
-          disabled={status === "sending"}
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-900/40 transition-all hover:bg-emerald-500 active:scale-95 disabled:opacity-60 disabled:cursor-not-allowed"
-        >
-          {status === "sending" ? (
-            <>
-              <svg className="h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none">
-                <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z" />
-              </svg>
-              Wird gesendet …
-            </>
-          ) : (
-            <>
-              Anfrage absenden
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="h-4 w-4">
-                <path d="M3.105 2.289a.75.75 0 00-.826.95l1.414 4.925A1.5 1.5 0 005.135 9.25h6.115a.75.75 0 010 1.5H5.135a1.5 1.5 0 00-1.442 1.086l-1.414 4.926a.75.75 0 00.826.95 28.896 28.896 0 0015.293-7.154.75.75 0 000-1.115A28.897 28.897 0 003.105 2.289z" />
-              </svg>
-            </>
-          )}
-        </button>
+        <div className="flex flex-col gap-3 sm:shrink-0 sm:flex-row">
+          <button
+            type="submit"
+            value="whatsapp"
+            className="cursor-pointer rounded-xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+          >
+            Per WhatsApp senden
+          </button>
+          <button
+            type="submit"
+            value="email"
+            className="cursor-pointer rounded-xl border border-slate-600 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:border-emerald-400 hover:text-emerald-300"
+          >
+            Per E-Mail senden
+          </button>
+        </div>
       </div>
     </form>
   );

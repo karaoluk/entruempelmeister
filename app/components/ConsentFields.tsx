@@ -4,7 +4,7 @@ import React from 'react';
  * Pflicht-Zustimmungen: `KundeConsent` steht im Kontaktformular, `HandwerkerConsent` ist für die
  * Registrierung der Betriebe vorbereitet.
  *
- * - Neue Feldnamen auch in public/__forms.html eintragen, sonst speichert Netlify sie nicht.
+ * - Im Kontaktformular stehen Auswahl, Zustimmung und TERMS_VERSION im Text der Nachricht (ContactForm.tsx).
  * - TERMS_VERSION bei jeder Änderung der AGB oder Vermittlungsbedingungen erhöhen.
  */
 export const TERMS_VERSION = '2026-12';
