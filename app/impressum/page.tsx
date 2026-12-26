@@ -20,17 +20,16 @@ export default function ImpressumPage() {
           <div className="space-y-6 text-slate-300">
             <div>
               <h2 className="text-xl font-semibold text-white mb-2">Anbieter</h2>
-              <p>Bayern-Rümpelprofis</p>
+              <p>Abdullah Karaoluk<br />handelnd unter Bayern-Rümpelprofis (Firma Karaoluk)</p>
             </div>
             <div>
-              <h2 className="text-xl font-semibold text-white mb-2">Geschäftsführer</h2>
-              <p>Abdullah Karaoluk</p>
+              <h2 className="text-xl font-semibold text-white mb-2">Rechtsform</h2>
+              <p>Einzelunternehmen</p>
             </div>
             <div>
               <h2 className="text-xl font-semibold text-white mb-2">Anschrift</h2>
               <address className="not-italic text-slate-200">
-                Firma Karaoluk
-                <br />Am Hedernfeld 26
+                Am Hedernfeld 26
                 <br />81375 München
                 <br />Deutschland
               </address>

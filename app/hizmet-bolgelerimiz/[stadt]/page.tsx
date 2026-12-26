@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ stadt: st
 
   return {
     title: `Entrümpelung & Hausauflösung in ${name} | Bayern-Rümpelprofis`,
-    description: `Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in ${name}. Kostenlose Besichtigung, transparentes Festpreisangebot, schnelle Termine.`,
+    description: `Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in ${name}. Kostenlose Besichtigung, transparentes Angebot, schnelle Termine.`,
     alternates: { canonical: `/hizmet-bolgelerimiz/${stadt}` },
   }
 }
@@ -40,7 +40,7 @@ export default async function CityPage({ params }: { params: Promise<{ stadt: st
           <h1 className="text-3xl md:text-4xl font-bold">Entrümpelung &amp; Hausauflösung in {name}</h1>
           <p className="mt-2 text-slate-300 max-w-3xl mx-auto">
             Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in {name} — kostenlose Besichtigung,
-            transparentes Festpreisangebot, schnelle Termine.
+            transparentes Angebot, schnelle Termine.
           </p>
           <p className="mt-4 text-slate-300 max-w-3xl mx-auto">
             {geo ? (

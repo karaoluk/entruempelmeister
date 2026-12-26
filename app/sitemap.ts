@@ -11,6 +11,7 @@ const pages = [
   '/gartenarbeit',
   '/hizmet-bolgelerimiz',
   '/agb',
+  '/widerruf',
   '/vermittlungsbedingungen/kunden',
   '/vermittlungsbedingungen/handwerker',
   '/impressum',

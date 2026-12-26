@@ -71,7 +71,7 @@ export default function AGBPage() {
       </Paragraph>
 
       <Paragraph title="§ 10 Widerrufsrecht">
-        <p>Verbrauchern steht bei Verträgen im Fernabsatz oder außerhalb von Geschäftsräumen grundsätzlich ein 14-tägiges Widerrufsrecht zu. Einzelheiten enthält die gesonderte Widerrufsbelehrung mit Muster-Formular, die der Kunde mit dem Angebot erhält. Vor Fristablauf beginnen wir nur auf ausdrücklichen Wunsch des Kunden.</p>
+        <p>Verbrauchern steht bei Verträgen im Fernabsatz oder außerhalb von Geschäftsräumen grundsätzlich ein 14-tägiges Widerrufsrecht zu. Einzelheiten enthält die gesonderte <Link href="/widerruf" className="text-emerald-400 hover:underline">Widerrufsbelehrung mit Muster-Formular</Link>, die der Kunde mit dem Angebot erhält. Vor Fristablauf beginnen wir nur auf ausdrücklichen Wunsch des Kunden.</p>
       </Paragraph>
 
       <Paragraph title="§ 11 Datenschutz">
