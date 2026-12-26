@@ -17,6 +17,7 @@ export default function HomePage() {
             <div className="max-w-4xl text-center mx-auto">
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight tracking-tight text-white">Entrümpelung München mit Bayern-Rümpelprofis</h1>
               <p className="mt-4 text-lg md:text-xl text-slate-200">Professionelle Entrümpelung München, Wohnungsauflösung und Hausauflösung in München &amp; Umgebung — schnell, zuverlässig und besenrein.</p>
+              <p className="mt-4 mx-auto max-w-2xl rounded-xl bg-black/60 px-4 py-3 text-base text-white">Wir führen Aufträge selbst aus oder vermitteln sie an selbstständige Handwerksbetriebe. Ihren Vertragspartner nennen wir Ihnen vor Vertragsschluss.</p>
 
 <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
   <a href="https://wa.me/491639603781" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-green-600 hover:bg-green-700">
@@ -247,6 +248,8 @@ export default function HomePage() {
               <Link href="/impressum" className="text-emerald-400 hover:text-emerald-300">Impressum</Link>
               <Link href="/datenschutz" className="text-slate-200 hover:text-emerald-300">Datenschutz</Link>
               <Link href="/agb" className="text-slate-200 hover:text-emerald-300">AGB</Link>
+              <Link href="/vermittlungsbedingungen/kunden" className="text-slate-200 hover:text-emerald-300">Vermittlung: Kunden</Link>
+              <Link href="/vermittlungsbedingungen/handwerker" className="text-slate-200 hover:text-emerald-300">Vermittlung: Handwerksbetriebe</Link>
               <Link href="/faq" className="text-slate-200 hover:text-emerald-300">FAQ</Link>
               <Link href="/hizmet-bolgelerimiz" className="text-slate-200 hover:text-emerald-300">Unsere Einsatzgebiete</Link>
             </div>
