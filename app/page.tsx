@@ -240,7 +240,7 @@ export default function HomePage() {
                 </svg>
               </a>
 
-              <a href="https://www.facebook.com/share/p/1AAo47Bee9/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+              <a href="https://www.facebook.com/profile.php?id=61597909689557" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
                   <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07C1.86 17.02 5.85 21.16 10.58 21.93v-7.2H8.08v-3.67h2.5V9.1c0-2.47 1.46-3.82 3.7-3.82 1.07 0 2.18.19 2.18.19v2.4h-1.23c-1.21 0-1.59.75-1.59 1.52v1.8h2.71l-.43 3.67h-2.28v7.2c4.73-.77 8.72-4.91 8.72-9.86z" />
                 </svg>
