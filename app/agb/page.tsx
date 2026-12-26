@@ -1,5 +1,13 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import LegalPage, { Paragraph } from '../components/LegalPage';
+
+export const metadata: Metadata = {
+  title: 'AGB | Bayern-Rümpelprofis',
+  description:
+    'Allgemeine Geschäftsbedingungen von Bayern-Rümpelprofis für Entrümpelung, Haushaltsauflösung und Entsorgung.',
+  alternates: { canonical: '/agb' },
+};
 
 export default function AGBPage() {
   return (

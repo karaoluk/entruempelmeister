@@ -4,6 +4,7 @@ import LegalPage, { Paragraph } from '../../components/LegalPage';
 export const metadata: Metadata = {
   title: 'Vermittlungsbedingungen für Handwerksbetriebe | Bayern-Rümpelprofis',
   description: 'Bedingungen für selbstständige Handwerksbetriebe, die Aufträge über Bayern-Rümpelprofis erhalten.',
+  alternates: { canonical: '/vermittlungsbedingungen/handwerker' },
 };
 
 export default function VermittlungHandwerkerPage() {

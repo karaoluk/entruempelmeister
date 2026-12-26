@@ -1,4 +1,12 @@
+import type { Metadata } from 'next';
 import Header from '../components/Header';
+
+export const metadata: Metadata = {
+  title: 'Datenschutzerklärung | Bayern-Rümpelprofis',
+  description:
+    'Informationen zur Verarbeitung personenbezogener Daten auf der Website von Bayern-Rümpelprofis.',
+  alternates: { canonical: '/datenschutz' },
+};
 
 export default function DatenschutzPage() {
   return (
@@ -40,6 +48,14 @@ export default function DatenschutzPage() {
         <h3 className="text-lg font-medium text-slate-200 mb-2">Anfrage per E-Mail, Telefon oder WhatsApp</h3>
         <p className="text-slate-400 leading-7 mb-4">
           Wenn Sie uns per E-Mail, Telefon oder WhatsApp kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO.
+        </p>
+        <h3 className="text-lg font-medium text-slate-200 mb-2">Kontaktformular</h3>
+        <p className="text-slate-400 leading-7 mb-4">
+          Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir Name, E-Mail-Adresse, Telefonnummer (freiwillig), gewünschte Leistung, Ihre Nachricht sowie Ihre Auswahl und Zustimmung zu unseren Bedingungen mit Zeitpunkt. Wir nutzen die Daten, um Ihre Anfrage zu bearbeiten (Art. 6 Abs. 1 lit. b DSGVO), und die Zustimmung als Nachweis (Art. 6 Abs. 1 lit. f DSGVO). Wir löschen sie, sobald sie dafür nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungsfristen gelten.
+        </p>
+        <h3 className="text-lg font-medium text-slate-200 mb-2">Hosting und Formularversand</h3>
+        <p className="text-slate-400 leading-7 mb-4">
+          Diese Website wird bei Netlify, Inc. (USA) gehostet. Beim Aufruf verarbeitet Netlify technische Zugriffsdaten wie IP-Adresse, Zeitpunkt und aufgerufene Seite, damit die Website sicher ausgeliefert werden kann (Art. 6 Abs. 1 lit. f DSGVO). Auch Nachrichten aus dem Kontaktformular werden über Netlify übermittelt und dort gespeichert. Dabei können Daten in die USA übertragen werden.
         </p>
       </section>
 

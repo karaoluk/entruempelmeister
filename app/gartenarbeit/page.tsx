@@ -1,18 +1,25 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Link from 'next/link';
 import Header from '../components/Header';
 
+export const metadata: Metadata = {
+  title: 'Gartenarbeit in München | Bayern-Rümpelprofis',
+  description:
+    'Rasenpflege, Hecken- und Strauchschnitt, Unkrautentfernung und Laubentsorgung in München und Umgebung.',
+  alternates: { canonical: '/gartenarbeit' },
+};
+
 export default function GartenarbeitPage() {
-  // Custom image placed first; drop the actual file at public/images/garten_custom.png
   const images = [
-    '/images/Screenshot_20260704-185646.png',
-    '/images/Screenshot_20260630-200829.png',
-    '/images/Screenshot_20260630-200846.png',
-    '/images/Screenshot_20260630-200902.png',
-    '/images/Screenshot_20260630-200923.png',
-    '/images/Screenshot_20260630-200943.png',
-    '/images/Screenshot_20260630-201007.png',
-    '/images/Screenshot_20260630-201025.png',
+    { src: '/images/gartenarbeit.webp', alt: 'Garten mit Rasen, Blumenbeeten und Gartenhaus' },
+    { src: '/images/hecke-in-form.webp', alt: 'In Form geschnittene Hecke' },
+    { src: '/images/garten-heckenschnitt.webp', alt: 'Heckenschnitt im Garten' },
+    { src: '/images/hecke-geschnitten.webp', alt: 'Frisch geschnittene Hecke mit Schnittgut' },
+    { src: '/images/garten-neupflanzung.webp', alt: 'Vorbereitetes Beet mit neuen Pflanzen' },
+    { src: '/images/hecke-gepflanzt.webp', alt: 'Neu gepflanzte Hecke am Weg' },
+    { src: '/images/bagger-wurzeln.webp', alt: 'Minibagger entfernt Baumstümpfe' },
+    { src: '/images/bagger-garten.webp', alt: 'Minibagger bei Erdarbeiten im Garten' },
   ];
 
   return (
@@ -27,9 +34,9 @@ export default function GartenarbeitPage() {
         <section className="rounded-3xl border border-slate-800 bg-slate-900/80 p-6 shadow-lg shadow-black/20">
           <h2 className="text-xl font-semibold text-white mb-4">Galerie</h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-            {images.map((src, i) => (
-              <div key={i} className="w-full h-48 overflow-hidden rounded-md bg-slate-800">
-                <img src={src} alt={`Gartenarbeit ${i+1}`} className="w-full h-full object-cover object-center" />
+            {images.map(({ src, alt }) => (
+              <div key={src} className="w-full h-48 overflow-hidden rounded-md bg-slate-800">
+                <img src={src} alt={alt} loading="lazy" className="w-full h-full object-cover object-center" />
               </div>
             ))}
           </div>

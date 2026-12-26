@@ -1,5 +1,13 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Header from '../components/Header';
+
+export const metadata: Metadata = {
+  title: 'Impressum | Bayern-Rümpelprofis',
+  description:
+    'Impressum und Anbieterkennzeichnung von Bayern-Rümpelprofis, Firma Karaoluk, München.',
+  alternates: { canonical: '/impressum' },
+};
 
 export default function ImpressumPage() {
   return (

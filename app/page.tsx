@@ -1,8 +1,16 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from './components/Header';
 import MoreInfo, { pillClass } from './components/MoreInfo';
+
+export const metadata: Metadata = {
+  title: 'Entrümpelung & Haushaltsauflösung München | Bayern-Rümpelprofis',
+  description:
+    'Entrümpelung, Haushaltsauflösung und Entsorgung in München und Umgebung. Kostenlose Besichtigung und besenreine Übergabe. Jetzt unverbindlich anfragen.',
+  alternates: { canonical: '/' },
+};
 
 export default function HomePage() {
   return (
@@ -11,7 +19,7 @@ export default function HomePage() {
       <Header />
 
       <main className="mx-auto max-w-6xl px-6 py-12 space-y-20">
-        <section id="hero" className="relative rounded-2xl overflow-hidden bg-[url('/images/Screenshot_20260704-181501.png')] bg-cover bg-center">
+        <section id="hero" className="relative rounded-2xl overflow-hidden bg-[url('/images/anhaenger-moebel.webp')] bg-cover bg-center">
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/30 to-black/60" />
           <div className="relative z-10 max-w-6xl mx-auto px-6 py-16">
             <div className="max-w-4xl text-center mx-auto">
@@ -56,17 +64,17 @@ export default function HomePage() {
                   <div className="md:flex-1">
                     <h3 className="text-2xl font-bold text-emerald-400 mb-4">Entrümpelung München</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-                      <Image src="/images/Screenshot_20260630-195232.png" alt="Entrümpelung Bestand 1" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195322.png" alt="Entrümpelung Bestand 2" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195416.png" alt="Entrümpelung Bestand 3" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195437.png" alt="Entrümpelung Bestand 4" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260630-195452.png" alt="Entrümpelung Bestand 5" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181501.png" alt="Entrümpelung Neu 1" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181558.png" alt="Entrümpelung Neu 2" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181654.png" alt="Entrümpelung Neu 3" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181715.png" alt="Entrümpelung Neu 4" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181733.png" alt="Entrümpelung Neu 5" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
-                      <Image src="/images/Screenshot_20260704-181746.png" alt="Entrümpelung Neu 6" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/transporter-beladen.webp" alt="Beladener Transporter mit Möbeln und Hausrat" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/dachzimmer-geraeumt.webp" alt="Leer geräumtes Dachzimmer mit Holzboden" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/kueche-geraeumt.webp" alt="Leer geräumte Küche" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/zimmer-dielenboden.webp" alt="Leer geräumtes Zimmer mit Dielenboden" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/zimmer-dachschraege.webp" alt="Leer geräumtes Zimmer mit Dachschräge" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/anhaenger-moebel.webp" alt="Anhänger mit Möbelteilen" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/garage-geraeumt.webp" alt="Leer geräumte Garage" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/ladung-teppiche.webp" alt="Teppiche und Möbelteile auf der Ladefläche" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/raum-geraeumt.webp" alt="Leer geräumter Raum mit Heizkörper" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/ladung-gesichert.webp" alt="Mit einem Netz gesicherte Ladung" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
+                      <Image src="/images/anhaenger-abfahrt.webp" alt="Voll beladener Anhänger vor der Abfahrt" width={640} height={384} className="w-full h-48 object-cover object-center rounded-md" />
                     </div>
                   </div>
 
@@ -92,7 +100,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195232.png" alt="Entsorgung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/transporter-beladen.webp" alt="Entsorgung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Entsorgung</h3>
@@ -103,7 +111,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195213.png" alt="Hausauflösung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/hausaufloesung-ladung.webp" alt="Hausauflösung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausauflösung</h3>
@@ -114,7 +122,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260630-195416.png" alt="Hausreinigung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/kueche-geraeumt.webp" alt="Hausreinigung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Hausreinigung</h3>
@@ -125,7 +133,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <a href="/gartenarbeit" className="block h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/Screenshot_20260704-185646.png" alt="Gartenarbeit" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/gartenarbeit.webp" alt="Gartenarbeit" width={640} height={384} className="w-full h-full object-cover object-center" />
               </a>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Gartenarbeit</h3>
@@ -136,7 +144,7 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-800 bg-slate-900/80 overflow-hidden shadow-lg shadow-black/20">
               <div className="h-48 overflow-hidden bg-slate-900">
-                <Image src="/images/PXL_20260601_101049822_1.jpg" alt="Renovierung" width={640} height={384} className="w-full h-full object-cover object-center" />
+                <Image src="/images/renovierung-bohrhammer.webp" alt="Renovierung" width={640} height={384} className="w-full h-full object-cover object-center" />
               </div>
               <div className="p-8">
                 <h3 className="text-xl font-semibold text-white mb-3">Renovierung</h3>
@@ -197,7 +205,7 @@ export default function HomePage() {
               <p className="text-slate-300 mb-4">Erreichen Sie uns bequem per Telefon oder E-Mail für Ihr Anliegen.</p>
               <ul className="text-slate-300 space-y-3 mb-6">
                 <li><span className="block text-slate-400">Firma</span><span className="text-slate-200">Bayern-Rümpelprofis</span></li>
-                <li><span className="block text-slate-400">Adress</span><span className="text-slate-200">Am Hedernfeld 26</span></li>
+                <li><span className="block text-slate-400">Adresse</span><span className="text-slate-200">Am Hedernfeld 26</span></li>
                 <li><span className="block text-slate-400">&nbsp;</span><span className="text-slate-200">81375 München</span></li>
                 <li><span className="block text-slate-400">Telefon</span><a href="tel:+491639603781" className="text-emerald-400 hover:underline">+49 163 9603781</a></li>
                 <li><span className="block text-slate-400">E-Mail</span><a href="mailto:Info@bayern-ruempelprofis.de" className="text-emerald-400 hover:underline">Info@bayern-ruempelprofis.de</a></li>

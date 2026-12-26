@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
+import { SITE_URL } from './site';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'Bayern-Rümpelprofis | Entrümpelung & Haushaltsauflösung München',
   description: 'Professionelle Entrümpelung, Haushaltsauflösung und Entsorgung in München und Umgebung. Schnell, zuverlässig und fair. Jetzt Angebot einholen!',
 };
@@ -16,9 +18,9 @@ export default function RootLayout({
     '@type': 'LocalBusiness',
     'name': 'Bayern-Rümpelprofis',
     'legalName': 'Firma Karaoluk',
-    'image': 'https://bayern-ruempelprofis.de/favicon.ico',
-    '@id': 'https://bayern-ruempelprofis.de',
-    'url': 'https://bayern-ruempelprofis.de',
+    'image': `${SITE_URL}/images/anhaenger-moebel.webp`,
+    '@id': SITE_URL,
+    'url': SITE_URL,
     'telephone': '+491639603781',
     'email': 'info@bayern-ruempelprofis.de',
     'address': {
