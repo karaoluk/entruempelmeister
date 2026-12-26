@@ -1,5 +1,13 @@
+import type { Metadata } from 'next';
 import React from 'react';
 import Header from '../components/Header';
+
+export const metadata: Metadata = {
+  title: 'Häufige Fragen zur Entrümpelung in München | Bayern-Rümpelprofis',
+  description:
+    'Antworten zu Besichtigung, Dauer, Entsorgung und Einsatzgebieten bei Entrümpelungen und Haushaltsauflösungen in München.',
+  alternates: { canonical: '/faq' },
+};
 
 export default function FAQPage() {
   return (
@@ -43,7 +51,7 @@ export default function FAQPage() {
                     'name': 'Bieten Sie eine kostenlose Entrümpelungs-Besichtigung in München an?',
                     'acceptedAnswer': {
                       '@type': 'Answer',
-                      'text': 'Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München ve nahegelegene Bayern-Regionen vorbei, um ein genaues Festpreisangebot zu erstellen.'
+                      'text': 'Ja. Bayern-Rümpelprofis kommt für eine kostenfreie Vor-Ort-Besichtigung in München und nahegelegene Bayern-Regionen vorbei, um ein genaues Festpreisangebot zu erstellen.'
                     }
                   },
                   {
@@ -75,7 +83,7 @@ export default function FAQPage() {
                     'name': 'Welche Stadtteile in München decken Sie für Entrümpelung ab?',
                     'acceptedAnswer': {
                       '@type': 'Answer',
-                      'text': 'Wir arbeiten in ganz München, inklusive Sendling, Schwabing, Bogenhausen, Nymphenburg, Laim ve Umgebung. Für Entrümpelung München sind wir Ihr lokaler Ansprechpartner mit schneller Verfügbarkeit.'
+                      'text': 'Wir arbeiten in ganz München, inklusive Sendling, Schwabing, Bogenhausen, Nymphenburg, Laim und Umgebung. Für Entrümpelung München sind wir Ihr lokaler Ansprechpartner mit schneller Verfügbarkeit.'
                     }
                   }
                 ]
