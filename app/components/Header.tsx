@@ -27,6 +27,7 @@ export default function Header() {
               <Link href="/faq" className="hover:underline">FAQ</Link>
               <Link href="/agb" className="hover:underline">AGB</Link>
               <Link href="/impressum" className="hover:underline">Impressum</Link>
+              <Link href="/datenschutz" className="hover:underline">Datenschutz</Link>
               <Link href="/#kontakt" className="hover:underline">Kontakt</Link>
             </nav>
           </div>

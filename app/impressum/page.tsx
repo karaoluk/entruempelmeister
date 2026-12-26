@@ -12,6 +12,7 @@ export default function ImpressumPage() {
             <Link href="/#kontakt" className="hover:underline">Kontakt</Link>
             <Link href="/faq" className="hover:underline">FAQ</Link>
             <Link href="/agb" className="hover:underline">AGB</Link>
+            <Link href="/datenschutz" className="hover:underline">Datenschutz</Link>
           </nav>
         </div>
       </header>

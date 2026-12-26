@@ -138,7 +138,7 @@ export default function ContactForm() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-zinc-500">
           Mit dem Absenden stimmen Sie unserer{" "}
-          <a href="#" className="text-emerald-400 hover:underline">
+          <a href="/datenschutz" className="text-emerald-400 hover:underline">
             Datenschutzerklärung
           </a>{" "}
           zu.
