@@ -228,21 +228,9 @@ export default function HomePage() {
         <section id="social" className="py-12 px-6 max-w-5xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center space-x-4">
-              <a href="https://www.instagram.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+              <a href="https://www.instagram.com/ruempelprofis.de/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
                   <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7.25a4.75 4.75 0 1 1 0 9.5 4.75 4.75 0 0 1 0-9.5zm0 1.5a3.25 3.25 0 1 0 0 6.5 3.25 3.25 0 0 0 0-6.5zM17.75 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" />
-                </svg>
-              </a>
-
-              <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
-                  <path d="M22 12.07C22 6.48 17.52 2 11.93 2S1.86 6.48 1.86 12.07C1.86 17.02 5.85 21.16 10.58 21.93v-7.2H8.08v-3.67h2.5V9.1c0-2.47 1.46-3.82 3.7-3.82 1.07 0 2.18.19 2.18.19v2.4h-1.23c-1.21 0-1.59.75-1.59 1.52v1.8h2.71l-.43 3.67h-2.28v7.2c4.73-.77 8.72-4.91 8.72-9.86z" />
-                </svg>
-              </a>
-
-              <a href="https://www.tiktok.com/@yourpage" target="_blank" rel="noopener noreferrer" aria-label="TikTok" className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 text-white">
-                  <path d="M12.75 2v6.22a4.5 4.5 0 1 0 4.5 4.5V8.5a6 6 0 1 1-6-6h. -0z" />
                 </svg>
               </a>
             </div>
