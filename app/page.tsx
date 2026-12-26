@@ -258,6 +258,7 @@ export default function HomePage() {
               <Link href="/agb" className="text-slate-200 hover:text-emerald-300">AGB</Link>
               <Link href="/vermittlungsbedingungen/kunden" className="text-slate-200 hover:text-emerald-300">Vermittlung: Kunden</Link>
               <Link href="/vermittlungsbedingungen/handwerker" className="text-slate-200 hover:text-emerald-300">Vermittlung: Handwerksbetriebe</Link>
+              <Link href="/handwerker" prefetch={false} className="text-slate-200 hover:text-emerald-300">Handwerker-Login</Link>
               <Link href="/faq" className="text-slate-200 hover:text-emerald-300">FAQ</Link>
               <Link href="/hizmet-bolgelerimiz" className="text-slate-200 hover:text-emerald-300">Unsere Einsatzgebiete</Link>
             </div>

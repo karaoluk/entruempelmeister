@@ -1,10 +1,11 @@
 import React from 'react';
 
 /**
- * Pflicht-Zustimmungen: `KundeConsent` steht im Kontaktformular, `HandwerkerConsent` ist für die
- * Registrierung der Betriebe vorbereitet.
+ * Pflicht-Zustimmungen: `KundeConsent` steht im Kontaktformular, `HandwerkerConsent` in der
+ * Registrierung der Betriebe (app/handwerker).
  *
  * - Im Kontaktformular stehen Auswahl, Zustimmung und TERMS_VERSION im Text der Nachricht (ContactForm.tsx).
+ * - Bei Betrieben prüft der Server die Zustimmung und speichert sie mit Version und Zeitpunkt.
  * - TERMS_VERSION bei jeder Änderung der AGB oder Vermittlungsbedingungen erhöhen.
  */
 export const TERMS_VERSION = '2026-12';

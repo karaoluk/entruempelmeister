@@ -58,7 +58,7 @@ export default function Header() {
 
         {menuOpen ? (
           <nav id="mobile-menu" aria-label="Mobile Navigation" className="lg:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-slate-800 px-6 py-3 text-slate-200">
-            {[...navLinks, { href: '/kontakt', label: 'Kontakt' }].map(({ href, label }) => (
+            {[...navLinks, { href: '/kontakt', label: 'Kontakt' }, { href: '/handwerker', label: 'Handwerker-Login' }].map(({ href, label }) => (
               <Link key={href} href={href} onClick={() => setMenuOpen(false)} className="block py-3 hover:text-emerald-300">{label}</Link>
             ))}
             <button type="button" onClick={openMakler} className="block w-full cursor-pointer py-3 text-left hover:text-emerald-300">Makler-Service</button>
