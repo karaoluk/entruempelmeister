@@ -248,6 +248,7 @@ export default function HomePage() {
             <p className="text-sm">© 2026 Makler Bonus / EntrümpelMeister. Alle Rechte vorbehalten.</p>
             <div className="flex flex-wrap items-center gap-4 text-sm">
               <Link href="/impressum" className="text-emerald-400 hover:text-emerald-300">Impressum</Link>
+              <Link href="/datenschutz" className="text-slate-200 hover:text-emerald-300">Datenschutz</Link>
               <Link href="/agb" className="text-slate-200 hover:text-emerald-300">AGB</Link>
               <Link href="/faq" className="text-slate-200 hover:text-emerald-300">FAQ</Link>
               <Link href="/hizmet-bolgelerimiz" className="text-slate-200 hover:text-emerald-300">Unsere Einsatzgebiete</Link>
